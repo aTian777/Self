@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hi! What can I get for you?
+
+2
+00:00:10,000 --> 00:00:16,000
+Could I get a small latte, please?
+
+3
+00:00:20,000 --> 00:00:26,000
+Sure. Would you like it hot or iced?
+
+4
+00:00:30,000 --> 00:00:36,000
+Iced, please. Can I have oat milk?
+
+5
+00:00:40,000 --> 00:00:46,000
+Of course. Is that for here or to go?
+
+6
+00:00:50,000 --> 00:00:56,000
+To go, thanks. That is all for me.
+
+7
+00:01:00,000 --> 00:01:06,000
+Excuse me. How do I get to the station?
+
+8
+00:01:10,000 --> 00:01:16,000
+Go straight for two blocks.
+
+9
+00:01:20,000 --> 00:01:26,000
+Then turn left at the bookstore.
+
+10
+00:01:30,000 --> 00:01:36,000
+Is it far from here?
+
+11
+00:01:40,000 --> 00:01:46,000
+No, it is about a ten-minute walk.
+
+12
+00:01:50,000 --> 00:01:56,000
+Perfect. Thanks for your help!
