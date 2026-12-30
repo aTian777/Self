@@ -7,3 +7,10 @@ local.properties
 *.iml
 *.jks
 *.keystore
+artifacts/
+formal/tla2tools.jar
+formal/room/states/
+formal/room/*.tlc.out
+formal/room/*.toolbox/
+formal/room/RoomBroken_TTrace_*.bin
+formal/room/RoomBroken_TTrace_*.tla
